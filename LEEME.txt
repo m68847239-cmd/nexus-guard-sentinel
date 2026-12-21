@@ -1,0 +1,1 @@
+Versión inicial PWA. Para instalarla, primero debe publicarse en un hosting HTTPS y abrirse su URL desde Chrome. No es antivirus y no puede vigilar sesiones Google ni detener compras. No introduzcas contraseñas ni códigos.

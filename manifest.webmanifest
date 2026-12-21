@@ -1,0 +1,8 @@
+{
+  "name": "NEXUS GUARD SENTINEL",
+  "short_name": "NEXUS GUARD",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#07110d",
+  "theme_color": "#07110d"
+}
